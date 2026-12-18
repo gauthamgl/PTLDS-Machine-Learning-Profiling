@@ -1,0 +1,19 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Downloaded GEO archive caches and generated outputs
+data/*.soft.gz
+results/
+/*.png
